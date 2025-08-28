@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-zinc-900 min-h-screen flex flex-col">
+  <div>
+   <!-- Door Animation Overlay -->
+  <div class="door-overlay">
+  <div class="door door-left"></div>
+  <div class="door door-right"></div>
+  </div>
+
+
+    <header class="fixed top-4 left-1/2 -translate-x-1/2 w-[90%] max-w-2xl 
+      bg-white/10 backdrop-blur-md border border-white/20
+      rounded-2xl shadow-lg px-6 py-4 flex justify-between items-center z-50">
+   <img src="./Images/portfolio logo.jpeg" class="w-14 rounded-xl"/>
+
+  <!-- Desktop nav -->
+  <nav class="hidden md:flex space-x-8">
+    <a href="#home" class="text-white/80 hover:text-white transition">Home</a>
+    <a href="#about" class="text-white/80 hover:text-white transition">About</a>
+    <a href="#projects" class="text-white/80 hover:text-white transition">Projects</a>
+    <a href="#contact" class="text-white/80 hover:text-white transition">Contact</a>
+  </nav>
+
+  <!-- Hamburger button (only mobile) -->
+  <button id="menu-btn" class="md:hidden text-white focus:outline-none">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" 
+         viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" 
+            d="M4 6h16M4 12h16M4 18h16" />
+    </svg>
+  </button>
+
+  <!-- Mobile menu (hidden by default) -->
+  <div id="mobile-menu" class="absolute top-20 left-0 w-full bg-black/90 
+   rounded-xl shadow-lg p-6 flex flex-col justify-center items-center space-y-4 hidden md:hidden">
+    <a href="#home" class="text-white/80 hover:text-white transition">Home</a>
+    <a href="#about" class="text-white/80 hover:text-white transition">About</a>
+    <a href="#projects" class="text-white/80 hover:text-white transition">Projects</a>
+    <a href="#contact" class="text-white/80 hover:text-white transition">Contact</a>
+  </div>
+</header>
+
+
+  <main>  
+<section id="home" 
+  class="flex flex-col-reverse md:flex-row items-center justify-between 
+         px-6 sm:px-10 md:px-16 lg:px-32 pt-32 md:pt-40 pb-16 md:pb-20 gap-10">
+
+  <!-- Left content -->
+  <div class="text-center md:text-left max-w-2xl">
+    <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white leading-tight">
+      Hi, I’m 
+      <span class="bg-gradient-to-r from-indigo-500 to-indigo-900 bg-clip-text text-transparent">
+        Bazan
+      </span>
+    </h1>
+
+    <p class="mt-6 text-base sm:text-lg md:text-xl text-white/70 leading-relaxed max-w-xl mx-auto md:mx-0">
+      Hi, I'm Bazan, a MERN Stack Developer. I build full-stack web applications using MongoDB, Express, React, and Node.js, creating responsive, dynamic, and high-performance user interfaces integrated seamlessly with robust backends. I enjoy turning ideas into scalable, interactive web solutions with clean, efficient code.
+    </p>
+
+    <!-- Buttons -->
+    <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+      <a href="#projects" 
+         class="px-6 py-3 rounded-xl text-white font-semibold 
+                bg-gradient-to-r from-indigo-500 to-indigo-900 
+                hover:from-purple-600 hover:to-pink-600 transition">
+        View Projects
+      </a>
+      <a href="#contact" 
+         class="px-6 py-3 rounded-xl border border-white/30 text-white 
+                hover:bg-white/10 transition">
+        Contact Me
+      </a>
+    </div>
+
+    <!-- Socials -->
+    <div class="flex justify-center md:justify-start mt-6 gap-6">
+      <a href="#"><i class="fa-brands fa-linkedin text-gray-400 text-3xl sm:text-4xl"></i></a>
+      <a href="https://github.com/DevBazz" target="_blank"><i class="fa-brands fa-github text-gray-400 text-3xl sm:text-4xl"></i></a>
+      <a href="./Images/BAZAN IQBAL RESUME.pdf"><i class="fa-solid fa-file text-gray-400 text-3xl sm:text-4xl"></i></a>
+    </div>
+  </div>
+
+  <!-- Right content -->
+  <div class="flex justify-center md:justify-end w-full md:w-1/2 relative">
+    <!-- Glow effect -->
+    <div class="absolute inset-0 flex items-center justify-center z-0">
+      <div class="w-60 sm:w-72 md:w-96 lg:w-[28rem] 
+                  h-60 sm:h-72 md:h-96 lg:h-[28rem] 
+                  bg-indigo-700 rounded-full blur-3xl opacity-40 animate-pulse">
+      </div>
+    </div>
+
+    <!-- Profile image -->
+    <img src="./Images/headshot2-removebg-preview (1).png" 
+         alt="profile illustration" 
+         class="relative w-48 sm:w-64 md:w-80 lg:w-96 rounded-full border-4 border-white/20 shadow-lg z-10">
+  </div>
+</section>
+
+<section id="about" class="py-20 px-6 sm:px-10 md:px-16 lg:px-32 bg-black text-white">
+  <h2 class="text-4xl font-extrabold text-center mb-12">
+    About <span class="text-indigo-500">Me</span>
+  </h2>
+
+  <div class="relative border-l border-gray-700 max-w-3xl mx-auto">
+
+    <!-- Timeline Item 1 -->
+    <div class="mb-12 ml-6">
+      <div class="absolute w-4 h-4 bg-indigo-500 rounded-full -left-2.5 border border-white"></div>
+      <h3 class="text-xl font-semibold">2022 - Started my Coding Journey</h3>
+      <p class="mt-2 text-white/70">
+        I began exploring programming fundamentals and built small projects using HTML, CSS, and JavaScript. 
+        This was the foundation of my journey into web development.
+      </p>
+    </div>
+
+    <!-- Timeline Item 2 -->
+    <div class="mb-12 ml-6">
+      <div class="absolute w-4 h-4 bg-indigo-500 rounded-full -left-2.5 border border-white"></div>
+      <h3 class="text-xl font-semibold">2023 - Diving into Frontend Development</h3>
+      <p class="mt-2 text-white/70">
+        Gained solid experience in building responsive websites with Tailwind CSS and animations with GSAP/Framer Motion. 
+        Started creating real-world projects and polished my UI/UX skills.
+      </p>
+    </div>
+
+    <!-- Timeline Item 3 -->
+    <div class="mb-12 ml-6">
+      <div class="absolute w-4 h-4 bg-indigo-500 rounded-full -left-2.5 border border-white"></div>
+      <h3 class="text-xl font-semibold">2024 - Exploring the MERN Stack</h3>
+      <p class="mt-2 text-white/70">
+        Learned backend technologies (Node.js, Express, MongoDB) and built full-stack apps integrated with React. 
+        Developed scalable, interactive projects and improved problem-solving.
+      </p>
+    </div>
+
+    <!-- Timeline Item 4 -->
+    <div class="ml-6">
+      <div class="absolute w-4 h-4 bg-indigo-500 rounded-full -left-2.5 border border-white"></div>
+      <h3 class="text-xl font-semibold">2025 - Present</h3>
+      <p class="mt-2 text-white/70">
+        Currently focusing on mastering advanced React concepts, animations, and performance optimization. 
+        Building high-quality projects to showcase in my portfolio and working on internships.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- Skills Section -->
+<section id="skills" class="px-6 md:px-16 lg:px-32 py-20 bg-zinc-900">
+  <div class="text-center">
+    <h2 class="text-4xl font-bold text-white">
+      My <span class="bg-gradient-to-r from-indigo-500 to-indigo-900 bg-clip-text text-transparent">Skills</span>
+    </h2>
+    <p class="mt-4 text-white/70 max-w-2xl mx-auto">
+      Here are some technologies and tools I use to build modern, responsive, and scalable web applications.
+    </p>
+  </div>
+
+  <!-- Frontend Skills -->
+  <div class="mt-12 flex flex-col items-center">
+    <h3 class="text-2xl font-semibold text-white mb-6 text-center">Frontend</h3>
+
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 xl:grid-cols-8 gap-6 text-center justify-center">
+      <!-- HTML -->
+      <div class="w-20 h-20 bg-white/10 backdrop-blur-md border border-white/20 rounded-xl 
+                  p-4 flex flex-col justify-center items-center hover:scale-105 transition">
+        <i class="fa-brands fa-html5 text-orange-500 text-4xl"></i>
+      </div>
+
+      <!-- CSS -->
+      <div class="w-20 h-20 bg-white/10 backdrop-blur-md border border-white/20 rounded-xl 
+                  p-4 flex flex-col justify-center items-center hover:scale-105 transition">
+        <i class="fa-brands fa-css3 text-blue-500 text-4xl"></i>
+      </div>
+
+      <!-- JavaScript -->
+      <div class="w-20 h-20 bg-white/10 backdrop-blur-md border border-white/20 rounded-xl 
+                  p-4 flex flex-col justify-center items-center hover:scale-105 transition">
+        <i class="fa-brands fa-js text-yellow-500 text-4xl"></i>
+      </div>
+
+      <!-- React -->
+      <div class="w-20 h-20 bg-white/10 backdrop-blur-md border border-white/20 rounded-xl 
+                  p-4 flex flex-col justify-center items-center hover:scale-105 transition">
+        <i class="fa-brands fa-react text-cyan-500 text-4xl"></i>
+      </div>
+
+      <!-- Vue -->
+      <div class="w-20 h-20 bg-white/10 backdrop-blur-md border border-white/20 rounded-xl 
+                  p-4 flex flex-col justify-center items-center hover:scale-105 transition">
+        <i class="fa-brands fa-vuejs text-green-500 text-4xl"></i>
+      </div>
+
+      <!-- Tailwind -->
+      <div class="w-20 h-20 bg-white/10 backdrop-blur-md border border-white/20 rounded-xl 
+                  p-2 flex justify-center items-center hover:scale-105 transition">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg" alt="Tailwind CSS" class="w-12 h-12 object-contain">
+      </div>
+
+      <!-- GSAP -->
+      <div class="w-20 h-20 bg-white/10 backdrop-blur-md border border-white/20 rounded-xl 
+                  p-2 flex justify-center items-center hover:scale-105 transition">
+        <img src="https://gsap.com/community/uploads/monthly_2020_03/tweenmax.png.cf27916e926fbb328ff214f66b4c8429.png" alt="GSAP" class="w-12 h-12 object-contain">
+      </div>
+
+      <!-- Framer Motion -->
+      <div class="w-20 h-20 bg-white/10 backdrop-blur-md border border-white/20 rounded-xl 
+                  p-2 flex justify-center items-center hover:scale-105 transition">
+        <img src="https://user-images.githubusercontent.com/7850794/164965509-2a8dc49e-2ed7-4243-a2c9-481b03bbc31a.png" alt="Framer Motion" class="w-12 h-12 object-contain">
+      </div>
+    </div>
+  </div>
+
+  <!-- Backend Skills -->
+  <div class="mt-12 flex flex-col items-center">
+    <h3 class="text-2xl font-semibold text-white mb-6 text-center">Backend</h3>
+
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6 text-center justify-center">
+      <!-- Node.js -->
+      <div class="w-20 h-20 bg-white/10 backdrop-blur-md border border-white/20 rounded-xl 
+                  p-4 flex justify-center items-center hover:scale-105 transition">
+        <i class="fa-brands fa-node-js text-green-500 text-4xl"></i>
+      </div>
+
+      <!-- Express -->
+      <div class="w-20 h-20 bg-white/10 backdrop-blur-md border border-white/20 rounded-xl 
+                  p-2 flex justify-center items-center hover:scale-105 transition">
+        <img src="https://www.manektech.com/storage/developer/1646733543.webp" alt="Express" class="w-12 h-12 object-contain">
+      </div>
+
+      <!-- REST API -->
+      <div class="w-20 h-20 bg-white/10 backdrop-blur-md border border-white/20 rounded-xl 
+                  p-2 flex justify-center items-center hover:scale-105 transition">
+        <img src="https://bookstack.cscms.me/uploads/images/gallery/2024-01/badges-rest-api-express-stage1.png" alt="REST API" class="w-12 h-12 object-contain">
+      </div>
+
+      <!-- Mongoose -->
+      <div class="w-20 h-20 bg-white/10 backdrop-blur-md border border-white/20 rounded-xl 
+                  p-2 flex justify-center items-center hover:scale-105 transition">
+        <img src="https://mongoosejs.com/docs/images/mongoose5_62x30_transparent.png" alt="Mongoose" class="w-16 h-8 object-contain">
+      </div>
+
+      <!-- EJS -->
+      <div class="w-20 h-20 bg-white/10 backdrop-blur-md border border-white/20 rounded-xl 
+                  p-2 flex justify-center items-center hover:scale-105 transition">
+        <img src="https://img.icons8.com/?size=192&id=Pxe6MGswB8pX&format=png" alt="EJS" class="w-12 h-12 object-contain">
+      </div>
+
+      <!-- JWT -->
+      <div class="w-20 h-20 bg-white/10 backdrop-blur-md border border-white/20 rounded-xl 
+                  p-2 flex justify-center items-center hover:scale-105 transition">
+        <img src="https://jwt.io/img/pic_logo.svg" alt="JWT" class="w-12 h-12 object-contain">
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="bg-black text-white py-16 px-4 sm:px-8 md:px-16" id="projects">
+    <h2 class="text-4xl font-bold text-white text-center ">
+      My <span class="bg-gradient-to-r from-indigo-500 to-indigo-900 bg-clip-text text-transparent">Projects</span>
+    </h2>
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+    
+    <!-- Left (Project Images) -->
+    <div class="flex flex-col sm:flex-row justify-center md:justify-start gap-6">
+      <!-- Mobile Mockup -->
+      <div class="w-40 h-80 bg-black rounded-3xl overflow-hidden shadow-lg mx-auto sm:mx-0">
+        <img src="./Images/scatch-mobile.png" alt="mobile preview" class="w-full h-full object-cover">
+      </div>
+      <!-- Desktop Mockup -->
+      <div class="hidden sm:block w-full sm:w-80 md:w-96 h-48 sm:h-56 md:h-76 rounded-2xl overflow-hidden shadow-xl ">
+        <img src="./Images/scatch-web.png" alt="desktop preview" class="w-[400px] h-96 object-contain">
+      </div>
+    </div>
+    
+    <!-- Right (Project Info) -->
+    <div>
+      <h2 class="text-2xl md:text-3xl font-bold mb-3">SCATCH Dashboard</h2>
+      <p class="text-gray-300 text-sm sm:text-base leading-relaxed mb-6">
+        The Scratch Admin Dashboard serves as a control hub for monitoring users, projects, and system health, giving admins a clear snapshot of platform performance while providing the tools to act quickly when needed.
+      </p>
+      
+      <!-- Tech Stack -->
+      <div class="flex flex-wrap gap-3 sm:gap-4 mb-6">
+        <i class="fa-brands fa-react text-cyan-500 text-4xl w-7 h-7 sm:w-8 sm:h-8"></i>
+        <i class="fa-brands fa-node-js text-green-500 text-4xl w-7 h-7 sm:w-8 sm:h-8"></i>
+        <img src="https://www.manektech.com/storage/developer/1646733543.webp" alt="Express" class="w-7 h-7 sm:w-8 sm:h-8 object-contain">
+        <img src="https://mongoosejs.com/docs/images/mongoose5_62x30_transparent.png" alt="Mongoose" class="w-7 h-7 sm:w-8 sm:h-8 object-contain">
+        <img src="https://bookstack.cscms.me/uploads/images/gallery/2024-01/badges-rest-api-express-stage1.png" alt="REST API" class="w-7 h-7 sm:w-8 sm:h-8 object-contain">
+      </div>
+      
+      <!-- Button -->
+      <a href="#"
+         class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 px-5 sm:px-6 py-2.5 sm:py-3 rounded-lg transition text-sm sm:text-base">
+        <span class="font-medium">EXPLORE</span>
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 sm:w-5 sm:h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+        </svg>
+      </a>
+    </div>
+    
+  </div>
+</section>
+
+
+
+<!-- Contact Section -->
+<section id="contact" class="py-16 px-6 ">
+  <div class="max-w-4xl mx-auto text-center">
+    <h2 class="text-3xl md:text-4xl font-bold text-indigo-400 mb-6">Get In Touch</h2>
+    <p class="text-gray-300 mb-12">
+      Whether you have a project idea, want to collaborate, or just say hi, feel free to reach out!
+    </p>
+
+    <!-- Contact Form -->
+    <div class="bg-white/10 backdrop-blur-lg border border-white/20 rounded-2xl p-8 shadow-xl">
+      <form class="grid grid-cols-1 md:grid-cols-2 gap-6"
+      action="https://formspree.io/f/xjkevevq"
+      method="POST"
+      >
+        
+        <!-- Name -->
+        <input type="text" placeholder="Your Name" 
+          class="w-full p-4 rounded-lg bg-black/40 border border-white/20 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+
+        <!-- Email -->
+        <input type="email" placeholder="Your Email" 
+          class="w-full p-4 rounded-lg bg-black/40 border border-white/20 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+
+        <!-- Subject -->
+        <input type="text" placeholder="Subject" 
+          class="w-full p-4 rounded-lg bg-black/40 border border-white/20 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 md:col-span-2">
+
+        <!-- Message -->
+        <textarea rows="5" placeholder="Your Message"
+          class="w-full p-4 rounded-lg bg-black/40 border border-white/20 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 md:col-span-2"></textarea>
+
+        <!-- Button -->
+        <button type="submit" 
+          class="md:col-span-2 w-full py-3 rounded-lg bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-semibold hover:opacity-90 transition">
+          Send Message
+        </button>
+      </form>
+    </div>
+
+    <!-- Social Icons -->
+    <div class="flex justify-center gap-6 mt-10">
+      <a href="#" class="text-gray-400 hover:text-indigo-400 text-2xl transition"><i class="fa-brands fa-github"></i></a>
+      <a href="#" class="text-gray-400 hover:text-indigo-400 text-2xl transition"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="#" class="text-gray-400 hover:text-indigo-400 text-2xl transition"><i class="fa-brands fa-twitter"></i></a>
+      <a href="#" class="text-gray-400 hover:text-indigo-400 text-2xl transition"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+  </div>
+</section>
+
+</main>
+  </div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="app.js"></script>
+</body>
+</html>

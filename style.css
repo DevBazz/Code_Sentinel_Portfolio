@@ -1,0 +1,26 @@
+.door-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 9999;
+  pointer-events: none; /* let clicks pass through after animation */
+}
+
+.door {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #9333ea, #4f46e5);
+}
+
+.door-left {
+  clip-path: polygon(0 0, 100% 0, 0 100%); /* Left diagonal triangle */
+  left: 0;
+}
+
+.door-right {
+  clip-path: polygon(100% 0, 100% 100%, 0 100%); /* Right diagonal triangle */
+  right: 0;
+}
